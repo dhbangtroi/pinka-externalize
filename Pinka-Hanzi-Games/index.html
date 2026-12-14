@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<!-- Updated: 2026-12-14 16:48:26 GMT+7 -->
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinka Hanzi Games — Chơi 1 ván, nhớ thêm n từ</title>
+  <meta name="description"
+    content="Học hành theo kiểu buông thả. Chơi chơi, viết viết, rồi tự nhiên nhớ Hán tự cùng Pinka Hanzi Games!" />
+  <meta name="theme-color" content="#ff4d79" />
+
+  <!-- Khi đẩy lên github.io, đổi URL tuyệt đối bên dưới để link share (Facebook/Zalo/Discord) hiện ảnh đẹp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pinka Hanzi Games — Chơi 1 ván, nhớ thêm n từ" />
+  <meta property="og:description"
+    content="Tự nhập file từ vựng, chơi Pika ghép chữ & luyện viết Hán tự. Offline 100%, không cần tài khoản." />
+  <meta property="og:image" content="./images/Pinka-Hanzi-Games - Banner.png" />
+
+  <link rel="icon" href="./images/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="./images/favicon-96x96.png" sizes="96x96" />
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif+SC:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="./styles.css">
+
+</head>
+
+<body>
+
+  <!-- Thanh điều hướng -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand"><img class="brand-logo" src="./images/favicon-96x96.png" width="32" height="32"
+          alt="" />Pinka
+        Hanzi Games</a>
+      <div class="nav-links">
+        <a href="#tong-quan">Tổng quan</a>
+        <a href="#pika">Pika Ghép Chữ</a>
+        <a href="#luyen-viet">Luyện Viết</a>
+        <a href="#file-demo">File Demo &amp; Cấu trúc</a>
+        <a href="#nho-ai">Nhờ AI làm file</a>
+        <a href="#ly-do">Vì sao tự nhập?</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- Banner mở đầu -->
+    <header class="hero">
+      <div class="banner-frame">
+        <img src="./images/Pinka-Hanzi-Games - Banner.png" width="1894" height="830"
+          alt="Pinka Hanzi Games - Chơi 1 ván, nhớ thêm n từ" />
+      </div>
+
+      <!-- Thay YOUR_GAME_URL_HERE bằng link Cloudflare Pages của game; 2 file demo đặt cùng thư mục với file HTML này -->
+      <div class="cta-group">
+        <a href="https://main.pinka-hanzi-games.pages.dev" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary">
+          🎮 Chơi ngay
+        </a>
+        <a href="./demo-hsk1.xlsx" download class="btn btn-secondary">
+          📥 Tải mẫu HSK1
+        </a>
+        <a href="./demo-lyrics.csv" download class="btn btn-secondary">
+          🎵 Tải mẫu Lời bài hát
+        </a>
+      </div>
+
+      <div class="hero-badges">
+        <span class="badge">📂 Tự nhập file CSV / Excel / JSON</span>
+        <span class="badge">📴 Chơi Offline 100%</span>
+        <span class="badge">🔒 Không cần tài khoản</span>
+        <span class="badge">🧠 Ôn tập thông minh FSRS</span>
+        <span class="badge">🤖 Nhờ AI làm file từ vựng giúp bạn</span>
+      </div>
+    </header>
+
+    <!-- Phần 1: Tổng quan -->
+    <section id="tong-quan">
+      <div class="section-header">
+        <span class="section-tag">Bắt đầu trong 30 giây</span>
+        <h2>Học Hán tự theo kiểu "buông thả" mà nhớ dai</h2>
+        <p class="section-desc">
+          Không giáo trình khô khan, không ép buộc học thuộc lòng. Bạn ném chính file từ vựng của mình vào, chơi vài ván
+          cho vui rồi chữ tự chui vào đầu lúc nào không hay.
+        </p>
+      </div>
+
+      <div class="quick-pills">
+        <div class="q-pill">
+          <strong>1. Nhập file từ vựng</strong>
+          Hỗ trợ CSV / Excel (XLSX) / JSON — may đo theo đúng list từ HSK, lời bài hát hay giáo trình của riêng bạn.
+        </div>
+        <div class="q-pill">
+          <strong>2. Lọc theo chủ đề</strong>
+          Chia nhỏ kho từ theo từng chủ đề có sẵn trong file để cày từng cụm cho đỡ ngợp.
+        </div>
+        <div class="q-pill">
+          <strong>3. Chơi 2 chế độ cực cuốn</strong>
+          Ghép cặp Pika kèm câu ví dụ &amp; Luyện viết đúng thứ tự nét với thuật toán nhắc ôn FSRS.
+        </div>
+        <div class="q-pill">
+          <strong>4. Lưu trữ gọn nhẹ</strong>
+          Lưu thẳng trên trình duyệt/máy, xuất file sao lưu và khôi phục sang máy khác chỉ với 1 cú bấm.
+        </div>
+      </div>
+
+      <p class="center-note">
+        🤔 Chưa có file từ vựng? Đừng lo — xem ngay mục
+        <a class="inline-link" href="#nho-ai">nhờ AI làm file giúp bạn</a>, hoặc đọc
+        <a class="inline-link" href="#ly-do">vì sao game của Pinka không cung cấp sẵn kho từ</a>.
+      </p>
+
+      <div class="infographic-box">
+        <div class="infographic-frame" role="button" tabindex="0" aria-label="Phóng to hướng dẫn tổng quan"
+          data-full="Pinka-Hanzi-Games - General - Infographic Guide.png">
+          <img src="./images/Pinka-Hanzi-Games - General - Infographic Guide.png" width="1024" height="1536"
+            alt="Hướng dẫn tổng quan 4 bước Pinka Hanzi Games" loading="lazy" />
+        </div>
+        <div class="zoom-hint">🔍 Bấm vào hình để phóng to xem chi tiết</div>
+      </div>
+    </section>
+
+    <!-- Phần 2: Pika Ghép chữ + Góc Ship OTP Hán tự -->
+    <section id="pika">
+      <div class="section-header">
+        <span class="section-tag">Chế độ 1 • Giải trí cực mạnh</span>
+        <h2>Pika Ghép Chữ — Vũ trụ "đẩy thuyền" Hán tự</h2>
+        <p class="section-desc">
+          Quên mấy con thú nối dây truyền thống đi, ở đây bạn nắm trong tay quyền lực tối thượng của cả tam giới Hán tự!
+        </p>
+      </div>
+
+      <!-- Góc kể chuyện OTP lầy lội -->
+      <div class="otp-story">
+        <p class="otp-intro">
+          💘 Chắc ai trong đời cũng đã từng mất ăn mất ngủ "ship" các cặp OTP mình si mê? Thế bạn đã bao giờ thử
+          <strong>ship các Hán tự</strong> với nhau chưa?!
+        </p>
+
+        <div class="otp-grid">
+          <div class="otp-card">
+            <div class="otp-title">🎬 Ngôn tình hay đam mỹ, quyền ở bạn!</div>
+            <p>
+              Liệu bạn sẽ bắc cầu cho chị <span class="hanzi-pill">星</span> đoàn tụ với anh <span
+                class="hanzi-pill">辰</span>, hay vẫn nhất quyết làm đạo diễn phim BL se duyên anh <span
+                class="hanzi-pill">是</span> với anh <span class="hanzi-pill">辰</span> với nhau hihi?
+            </p>
+          </div>
+
+          <div class="otp-card">
+            <div class="otp-title">💔 Vượt ngàn sóng gió ngược tâm</div>
+            <p>
+              Liệu bạn có đủ kiên nhẫn tìm ra đường đi để cho <span class="hanzi-pill">爱</span> đến với <span
+                class="hanzi-pill">情</span> dù lắm ngăn trở cách biệt bởi:
+              <br />
+              <span class="hanzi-obstacle">悲</span>
+              <span class="hanzi-obstacle">伤</span>
+              <span class="hanzi-obstacle">愁</span>
+              <span class="hanzi-obstacle">恨</span>
+              <span class="hanzi-obstacle">怒</span>
+              <span class="hanzi-obstacle">生</span>
+              <span class="hanzi-obstacle">死</span> ?
+            </p>
+          </div>
+
+          <div class="otp-card">
+            <div class="otp-title">💒 Đám cưới tập thể chấn động</div>
+            <p>
+              Hay là đã thử bao giờ tổ chức đám cưới chung cho 2 anh em sinh đôi <span class="hanzi-pill">重</span> <span
+                class="hanzi-pill">重</span> quấn quýt với 2 chị em cùng cha khác ông nội <span
+                class="hanzi-pill">来</span> <span class="hanzi-pill">逢</span> hehe?
+            </p>
+          </div>
+        </div>
+
+        <div class="otp-footer">
+          👑 <strong>Hãy thử đi, bảo đảm ghiền!</strong> Chưa kể các nhân vật và gia phả của họ cũng như các mối quan hệ
+          chằng chéo đan xen hoàn toàn là do bạn làm chủ. Cảm giác cool ngầu như mình làm <strong>chúa tể tam
+            giới</strong> luôn á!
+        </div>
+      </div>
+
+      <div class="infographic-box">
+        <div class="infographic-frame" role="button" tabindex="0" aria-label="Phóng to hướng dẫn chơi Pika Ghép chữ"
+          data-full="Pinka-Hanzi-Games - Pika - Infograpic Guide.png">
+          <img src="./images/Pinka-Hanzi-Games - Pika - Infograpic Guide.png" width="1568" height="2352"
+            alt="Hướng dẫn chơi Pika Ghép chữ - Pinka Hanzi Games" loading="lazy" />
+        </div>
+        <div class="zoom-hint">🔍 Bấm vào hình để phóng to xem chi tiết nút hỗ trợ &amp; cách tính điểm</div>
+      </div>
+    </section>
+
+    <!-- Phần 3: Luyện viết -->
+    <section id="luyen-viet">
+      <div class="section-header">
+        <span class="section-tag">Chế độ 2 • Nhớ mặt chữ &amp; nét viết</span>
+        <h2>Luyện Viết Chuẩn Nét — Tự tin múa bút không sợ sai</h2>
+        <p class="section-desc">
+          Gặp chữ quen mặt nhưng đặt bút xuống lại quên mất nét nào trước nét nào sau? Chế độ Luyện viết sẽ giấu chữ vào
+          ô vuông bí mật để bạn tự tay khôi phục từ ký ức.
+        </p>
+      </div>
+
+      <div class="infographic-box">
+        <div class="infographic-frame" role="button" tabindex="0" aria-label="Phóng to hướng dẫn Luyện viết"
+          data-full="Pinka-Hanzi-Games - Writing - Infograpic Guide.png">
+          <img src="./images/Pinka-Hanzi-Games - Writing - Infograpic Guide.png" width="1568" height="2352"
+            alt="Hướng dẫn chơi Luyện viết - Pinka Hanzi Games" loading="lazy" />
+        </div>
+        <div class="zoom-hint">🔍 Bấm vào hình để phóng to xem hướng dẫn từng nút chức năng</div>
+      </div>
+    </section>
+
+    <!-- Phần 4: File Demo & Cấu trúc dữ liệu -->
+    <section id="file-demo">
+      <div class="section-header">
+        <span class="section-tag">Đạo cụ tạo vũ trụ riêng</span>
+        <h2>2 File Demo Đậm Chất Cày Cuốc + Cấu Trúc Nhập Liệu</h2>
+        <p class="section-desc">
+          Ngại gõ từ đầu? Tải sẵn 2 file mẫu <strong>HSK1</strong> và <strong>Lời bài hát</strong> ném thẳng vào nút
+          <strong>Nhập dữ liệu</strong> trên trình duyệt, hoặc tự "đẻ" file riêng theo ý thích mà vẫn chuẩn form!
+        </p>
+      </div>
+
+      <div class="demo-showcase">
+        <div class="demo-card">
+          <div>
+            <h3>📚 Demo 1: HSK1 — Khởi động nhẹ nhàng</h3>
+            <p>
+              Dành cho các bạn mới bước chân vào chốn giang hồ Hán tự, gom loạt từ nền tảng chuẩn chỉnh để tập ghép cặp
+              và tập múa bút không bị choáng.
+            </p>
+          </div>
+          <div>
+            <a href="./demo-hsk1.csv" download class="btn btn-secondary btn-mini">
+              📥 Tải demo HSK1
+            </a>
+          </div>
+        </div>
+
+        <div class="demo-card">
+          <div>
+            <h3>🎶 Demo 2: Lời bài hát — Vừa nghe nhạc vừa "ship"</h3>
+            <p>
+              Bê nguyên từ vựng và câu hát cực thơ vào làm sân chơi — biến mỗi câu nhạc thành drama riêng cho dàn nhân
+              vật chữ Hán của bạn.
+            </p>
+          </div>
+          <div>
+            <a href="./demo-lyrics.csv" download class="btn btn-secondary btn-mini">
+              🎵 Tải demo Lời bài hát
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="format-grid">
+        <div class="format-box">
+          <h3>📄 Cách 1: Nhập CSV (<code>Vocabulary.csv</code>)</h3>
+          <p>
+            Tạo file UTF-8 (khuyến nghị đặt tên <code>Vocabulary.csv</code>, dòng đầu là header). Bấm nút
+            <strong>Nhập dữ liệu</strong> trên trình duyệt là xong.
+          </p>
+          <ul>
+            <li><strong>Bắt buộc:</strong> chỉ cần cột <code>hanzi</code>, các cột khác để
+              trống vô tư.</li>
+            <li><strong>Tùy chọn <code>topic</code>:</strong> thiếu hoặc để trống thì tự động chui vào <strong>Không chủ
+                đề</strong>.</li>
+            <li>Tên file không quan trọng; bộ lọc chủ đề dùng chung cho cả <strong>Pika</strong> và <strong>Luyện
+                viết</strong>.</li>
+          </ul>
+          <div class="code-block">
+            <button class="copy-btn" type="button" data-copy="csv-sample">📋 Sao chép</button>
+            <pre
+              id="csv-sample"><code>hanzi,pinyin,han_viet,meaning,topic,example_hanzi,example_pinyin,example_translation,tags
+朋友,péngyou,BẰNG HỮU,bạn bè,HSK1,我有一个好朋友。,Wǒ yǒu yí ge hǎo péngyou.,Tôi có một người bạn tốt.,giao tiếp
+再见,zàijiàn,TÁI KIẾN,tạm biệt,Du lịch,明天见，再见！,"Míngtiān jiàn, zàijiàn!","Hẹn gặp ngày mai, tạm biệt!",giao tiếp</code></pre>
+          </div>
+        </div>
+
+        <div class="format-box">
+          <h3>📊 Cách 2: Nhập Workbook <code>.xlsx</code> (hoặc <code>.json</code>)</h3>
+          <p>
+            Nếu khoái làm đẹp bằng Excel (<code>.xlsx</code>), workbook cần có một sheet
+            tên
+            <code>Vocabulary</code> (dòng đầu mỗi sheet là tên cột).
+          </p>
+          <ul>
+            <li><strong>Dễ dãi hết nấc:</strong> tên sheet/header không phân biệt hoa thường, khoảng trắng hay dấu gạch
+              dưới — <code>vocabulary</code>, <code>Han Viet</code>, <code>han_viet</code>, <code>han viet</code> đều
+              được nhận diện.</li>
+            <li><strong><code>topic</code> đa năng:</strong> ghi cấp độ (<code>HSK1</code>, <code>HSK2</code>), chủ đề
+              (<code>Internet</code>, <code>Du lịch</code>) hay tên bài hát (<code>AiJiangShanGengAiMeiRen</code>,
+              <code>ZhengFu</code>...) bằng Hán tự, pinyin, tiếng Việt hay tiếng Anh đều ok.
+            </li>
+            <li><strong>Nhiều chủ đề cho 1 từ:</strong> tách bằng dấu <code>|</code>, dấu phẩy <code>,</code> hoặc dấu
+              chấm phẩy <code>;</code>. Bỏ cột hoặc để trống sẽ thành <strong>Không chủ đề</strong>.</li>
+          </ul>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Sheet</th>
+                  <th>Cột bắt buộc</th>
+                  <th>Cột tùy chọn thường dùng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>Vocabulary</code></td>
+                  <td><code>hanzi</code></td>
+                  <td><code>pinyin</code>, <code>han_viet</code>, <code>meaning</code>, <code>topic</code>,
+                    <code>tags</code>, <code>example_hanzi</code>, <code>example_pinyin</code>,
+                    <code>example_translation</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-banner">
+        <strong>💡 Mẹo sống sót khi tự chế file từ vựng:</strong>
+        <ul>
+          <li><strong>Chơi Luyện viết:</strong> nếu câu ví dụ (VD) cần luyện viết mà thiếu <code>pinyin</code> hoặc
+            <code>meaning</code>, bạn sẽ dễ "mù đường" vì không biết app đang gọi tên từ nào.
+          </li>
+          <li><strong>Chơi Pika:</strong> muốn từ hai chữ xuất hiện trên bàn để ghép/ship cho đã tay, nhớ điền đủ
+            <code>example_hanzi</code> nha!
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Phần 5: Nhờ AI biến giáo trình thành file từ vựng -->
+    <section id="nho-ai">
+      <div class="section-header">
+        <span class="section-tag">Thời đại AI • Đỡ tốn công</span>
+        <h2>Để AI làm giúp phần "gõ file", bạn chỉ lo phần chơi</h2>
+        <p class="section-desc">
+          Giờ là thời đại AI rồi — bạn hoàn toàn có thể nhờ một trợ lý AI (Claude, ChatGPT, Gemini...) biến giáo trình,
+          sổ tay ghi chú Hán tự hay ảnh chụp trang vở của mình thành đúng file từ vựng cho game này. Vừa học, vừa chơi,
+          vừa đỡ mất công gõ từng dòng!
+        </p>
+      </div>
+
+      <div class="ai-steps">
+        <div class="ai-step">
+          <strong>Chuẩn bị tài liệu</strong>
+          Chụp ảnh trang sổ tay/giáo trình, hoặc copy đoạn văn bản, hoặc đính kèm file PDF/Word của bạn.
+        </div>
+        <div class="ai-step">
+          <strong>Gửi cho AI kèm prompt</strong>
+          Dán prompt mẫu của Pinka bên dưới, rồi đính kèm tài liệu ở bước 1. Nên gửi từng phần nhỏ (khoảng 50–100 từ một
+          lượt) cho AI làm kỹ.
+        </div>
+        <div class="ai-step">
+          <strong>Lưu thành file</strong>
+          Copy khối CSV AI trả về, dán vào Notepad/TextEdit rồi lưu tên <code>Vocabulary.csv</code> với bảng mã
+          <strong>UTF-8</strong>. Hoặc dán vào Excel rồi lưu .xlsx.
+        </div>
+        <div class="ai-step">
+          <strong>Nhập vào game &amp; chơi</strong>
+          Bấm <strong>Nhập dữ liệu</strong> trong game, chọn file vừa lưu. Chọn chủ đề rồi chơi thôi!
+        </div>
+      </div>
+
+      <div class="format-box">
+        <h3>✨ Prompt Pinka đề xuất</h3>
+        <p>Bấm <strong>Sao chép</strong>, dán vào AI, rồi đính kèm giáo trình/sổ tay của bạn. Bạn có thể sửa phần
+          <em>topic</em> và ghi chú riêng cho hợp nhu cầu.
+        </p>
+        <div class="code-block">
+          <button class="copy-btn" type="button" data-copy="ai-prompt">📋 Sao chép prompt</button>
+          <pre id="ai-prompt" class="wrap"><code>Bạn là trợ lý giúp mình tạo file từ vựng tiếng Trung cho game Pinka Hanzi Games.
+
+Mình sẽ gửi nội dung giáo trình / sổ tay ghi chú Hán tự của mình (văn bản, ảnh chụp hoặc PDF). Hãy trích xuất toàn bộ từ vựng trong đó và trả về MỘT bảng CSV theo đúng quy tắc sau:
+
+1. Dòng đầu tiên là header, giữ nguyên đúng chữ thường và đúng thứ tự:
+hanzi,pinyin,han_viet,meaning,topic,example_hanzi,example_pinyin,example_translation,tags
+
+2. Mỗi dòng là một từ hoặc cụm từ. Cột hanzi là bắt buộc, dùng chữ giản thể (nếu tài liệu của mình dùng phồn thể thì giữ nguyên phồn thể).
+
+3. pinyin ghi đầy đủ dấu thanh (ví dụ: péngyou). han_viet viết HOA (ví dụ: BẰNG HỮU), nếu từ không có âm Hán Việt phổ biến thì để trống. meaning là nghĩa tiếng Việt ngắn gọn, sát nghĩa trong tài liệu.
+
+4. topic: đặt theo tên bài/chủ đề trong tài liệu của mình (ví dụ: Bài 3, HSK1, Du lịch). Nếu một từ thuộc nhiều chủ đề thì tách bằng dấu |
+
+5. example_hanzi: một câu ví dụ ngắn chứa đúng từ đó (ưu tiên lấy nguyên từ tài liệu của mình; nếu tài liệu không có, hãy viết một câu đơn giản, tự nhiên, dễ hiểu). example_pinyin và example_translation là pinyin và bản dịch tiếng Việt của câu đó. tags: từ khóa ngắn nếu có, không thì để trống.
+
+6. Chỗ nào tài liệu không có và bạn không chắc chắn thì để trống, tuyệt đối không bịa.
+
+7. Ô nào chứa dấu phẩy thì bọc cả ô trong dấu ngoặc kép "...".
+
+8. Chỉ trả về nội dung CSV trong một khối code, không giải thích thêm bên trong khối đó. Nếu danh sách dài, hãy chia thành nhiều phần khoảng 50 dòng và đợi mình gõ "tiếp" rồi mới gửi phần sau.
+
+Sau khối code, hãy liệt kê riêng những dòng bạn không chắc chắn (pinyin, Hán Việt, nghĩa hoặc chữ trong ảnh khó đọc) để mình kiểm tra lại.
+
+Dưới đây là tài liệu của mình:</code></pre>
+        </div>
+      </div>
+
+      <div class="warn-banner">
+        <strong>⚠️ Nhớ kiểm tra lại trước khi cày nha:</strong>
+        <ul>
+          <li>AI đôi khi nhầm <strong>pinyin</strong> (nhất là chữ đa âm), <strong>âm Hán Việt</strong> hoặc đọc sai
+            chữ khi ảnh chụp mờ. Quét nhanh một lượt, nhất là các dòng AI đánh dấu "không chắc chắn".</li>
+          <li>Câu ví dụ do AI tự viết nên đọc lại thử có tự nhiên không, hoặc bảo AI chỉ dùng câu có trong tài liệu của
+            bạn.</li>
+          <li>Nếu mở file CSV bằng Excel bị lỗi font, hãy chọn <em>Lưu dưới dạng → CSV UTF-8</em>, hoặc dán nội dung vào
+            sheet tên <code>Vocabulary</code> rồi lưu .xlsx.</li>
+          <li>Đừng gửi tài liệu có thông tin cá nhân nhạy cảm cho AI nhé.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Phần 6: Vì sao Pinka không làm trọn gói -->
+    <section id="ly-do">
+      <div class="section-header">
+        <span class="section-tag">Đôi lời từ Pinka</span>
+        <h2>Vì sao Pinka không có sẵn kho từ vựng trọn gói?</h2>
+        <p class="section-desc">
+          Câu hỏi hay gặp: "Sao không làm luôn đủ HSK 1 đến 6 cho tiện?". Pinka cố tình để bạn tự mang từ vựng của mình
+          vào, và đây là lý do.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>📚 Mỗi bạn học một kiểu</h3>
+          <p>
+            Người học HSK 2.0, người theo HSK 3.0, người học theo giáo trình Hán ngữ, người học từ bài hát, phim hay
+            công việc... Một kho cố định khó mà vừa với tất cả. Tự nhập file thì game luôn khớp đúng thứ bạn đang học.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <h3>🧠 Từ do chính bạn chọn thì dễ nhớ hơn</h3>
+          <p>
+            Từ gắn với bài học, bài hát hay câu chuyện của riêng bạn sẽ bám lâu hơn một danh sách ai cũng giống ai.
+            Pinka muốn là sân chơi cho kho từ của bạn, chứ không muốn quyết định thay bạn nên học gì.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <h3>©️ Tôn trọng bản quyền</h3>
+          <p>
+            Giáo trình, từ điển, lời bài hát hay câu ví dụ đều có tác giả và nhà xuất bản. Pinka chỉ làm công cụ, còn
+            nội dung do bạn tự chuẩn bị từ tài liệu bạn hợp pháp có. Hai file demo chỉ là mẫu nhỏ để bạn xem cấu trúc.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <h3>🔒 Nhẹ, riêng tư, chạy offline</h3>
+          <p>
+            Không đăng ký tài khoản, không máy chủ lưu từ vựng của bạn: mọi thứ nằm ngay trên máy bạn. Không nhét sẵn
+            hàng nghìn từ nên game cũng nhẹ và mở lên là chơi.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <h3>✅ Bạn kiểm soát độ chính xác</h3>
+          <p>
+            Pinyin, nghĩa, âm Hán Việt hay cách dùng từ có thể khác nhau tùy giáo trình và thay đổi theo thời gian. Khi
+            bạn nắm file trong tay, bạn tự sửa, thêm, bớt bất cứ lúc nào mà không phải chờ bản cập nhật.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <h3>🤖 AI đã làm phần mệt nhất rồi</h3>
+          <p>
+            Ngày xưa tự gõ file từ vựng rất cực. Giờ chỉ cần một prompt, AI biến sổ tay của bạn thành file chuẩn chỉ
+            trong vài phút. Xem lại mục <a class="inline-link" href="#nho-ai">nhờ AI làm file</a> nhé!
+          </p>
+        </div>
+      </div>
+
+      <div class="tip-banner">
+        <strong>💌 Tóm lại:</strong> Pinka lo sân chơi và cách ôn tập thông minh, còn bạn lo "nguyên liệu". Nhờ vậy
+        game vừa nhẹ, vừa đúng thứ bạn cần, vừa không đụng chạm bản quyền của ai. Chúc bạn chơi vui!
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Made by <strong>Pinka Codess</strong> • <em>Chơi 1 ván – Nhớ thêm n từ</em>
+  </footer>
+
+  <!-- Modal Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox-close" type="button" aria-label="Đóng">&times;</button>
+    <img id="lightbox-img" src="" alt="Phóng to hướng dẫn" />
+  </div>
+
+  <script>
+    var lightbox = document.getElementById('lightbox');
+    var lightboxImg = document.getElementById('lightbox-img');
+    var lastFocus = null;
+
+    function openLightbox(src, alt) {
+      lastFocus = document.activeElement;
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || 'Phóng to hướng dẫn';
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      lightbox.querySelector('.lightbox-close').focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      if (lastFocus) lastFocus.focus();
+    }
+
+    // Mở lightbox bằng chuột hoặc bàn phím (Enter / Space)
+    document.querySelectorAll('.infographic-frame[data-full]').forEach(function (el) {
+      var open = function () {
+        var img = el.querySelector('img');
+        openLightbox(el.getAttribute('data-full'), img ? img.alt : '');
+      };
+      el.addEventListener('click', open);
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+      });
+    });
+
+    lightbox.addEventListener('click', closeLightbox);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
+    });
+
+    // Nút Sao chép cho khối CSV mẫu và prompt AI
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.getAttribute('data-copy'));
+        var text = target.innerText.trim();
+        var original = btn.textContent;
+
+        function ok() {
+          btn.classList.add('done');
+          btn.textContent = '✅ Đã chép!';
+          setTimeout(function () {
+            btn.classList.remove('done');
+            btn.textContent = original;
+          }, 1800);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(ok).catch(fallback);
+        } else {
+          fallback();
+        }
+
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); ok(); } catch (err) { }
+          document.body.removeChild(ta);
+        }
+      });
+    });
+
+    // Tô sáng mục menu đang xem
+    var navLinks = document.querySelectorAll('.nav-links a');
+    var sections = Array.prototype.map.call(navLinks, function (a) {
+      return document.querySelector(a.getAttribute('href'));
+    });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            navLinks.forEach(function (a) {
+              a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+            });
+          }
+        });
+      }, { rootMargin: '-30% 0px -60% 0px' });
+      sections.forEach(function (s) { if (s) io.observe(s); });
+    }
+  </script>
+</body>
+
+</html>
